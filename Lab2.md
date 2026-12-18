@@ -1,6 +1,6 @@
 LAB 2: Perform MongoDB Queries using use, create, show, drop and insert method
 
-1. Create a new database named “Darshan”.
+1. Create a new database named “Darshan”.\n
 use Darshan
 
 2. List all the databases.
